@@ -114,7 +114,7 @@ fecha_partido,local,visitante,pick_recomendado,es_combo,pick_probabilidad,pick_c
 2026-11-28 15:00:00,Man United,Brentford,Over 7.5 corners,False,86.3,1.06,2026-11-28,,
 2026-11-28 17:30:00,Ipswich,Aston Villa,Under 11.5 corners,False,81.1,1.13,2026-11-28,,
 2026-11-29 12:00:00,Everton,Liverpool,Under 12.5 corners,False,80.9,1.14,2026-11-29,,
-2026-11-29 14:05:00,Fulham,Bournemouth,Over 1.5 goles,False,80.9,1.14,2026-11-29,,
+2026-11-29 14:05:00,Fulham,Bournemouth,Over 1.5 goles,False,80.9,1.14,2026-11-29,1.0-2.0,True
 2026-11-29 14:05:00,Brighton,Newcastle,Más tiros totales: Brighton,False,82.2,1.12,2026-11-29,,
 2026-11-29 14:05:00,Sunderland,Tottenham,Under 11.5 corners,False,80.7,1.14,2026-11-29,,
 2026-11-29 14:05:00,Crystal Palace,Hull,Over 7.5 corners,False,81.9,1.12,2026-11-29,,
