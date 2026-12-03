@@ -5059,12 +5059,13 @@ Date,HomeTeam,AwayTeam,FTHG,FTAG,FTR,HC,AC,HY,AY,HST,AST,HF,AF,HS,AS,Referee
 29/11/2026,Everton,Liverpool,1.0,1.0,D,5.0,9.0,2.0,1.0,4.0,3.0,13.0,8.0,14.0,21.0,M Oliver
 29/11/2026,Fulham,Bournemouth,1.0,2.0,A,3.0,2.0,2.0,5.0,3.0,6.0,15.0,13.0,8.0,11.0,S Attwell
 29/11/2026,Sunderland,Tottenham,0.0,2.0,A,1.0,5.0,2.0,2.0,1.0,4.0,10.0,13.0,7.0,10.0,P Bankes
-01/12/2026,Coventry,Ipswich,2.0,0.0,H,,,,,,,,,,,
-02/12/2026,Man City,Leeds,2.0,0.0,H,,,,,,,,,,,
-02/12/2026,Liverpool,Sunderland,2.0,1.0,H,,,,,,,,,,,
-02/12/2026,Hull,Nott'm Forest,1.0,1.0,D,,,,,,,,,,,
-02/12/2026,Chelsea,Crystal Palace,2.0,1.0,H,,,,,,,,,,,
-02/12/2026,Aston Villa,Everton,2.0,1.0,H,,,,,,,,,,,
-02/12/2026,Brentford,Arsenal,1.0,1.0,D,,,,,,,,,,,
-02/12/2026,Newcastle,Man United,2.0,1.0,H,,,,,,,,,,,
-02/12/2026,Bournemouth,Brighton,0.0,0.0,D,,,,,,,,,,,
+01/12/2026,Coventry,Ipswich,2.0,0.0,H,4.0,7.0,0.0,2.0,8.0,2.0,8.0,13.0,21.0,13.0,A Kitchen
+02/12/2026,Aston Villa,Everton,2.0,1.0,H,9.0,6.0,3.0,4.0,4.0,3.0,9.0,9.0,14.0,14.0,T Bramall
+02/12/2026,Bournemouth,Brighton,0.0,0.0,D,1.0,7.0,1.0,2.0,4.0,3.0,13.0,19.0,13.0,15.0,T Harrington
+02/12/2026,Brentford,Arsenal,1.0,1.0,D,3.0,3.0,1.0,2.0,4.0,6.0,8.0,11.0,13.0,17.0,S Barrott
+02/12/2026,Chelsea,Crystal Palace,2.0,1.0,H,12.0,1.0,1.0,4.0,10.0,2.0,4.0,12.0,24.0,9.0,T Kirk
+02/12/2026,Hull,Nott'm Forest,1.0,1.0,D,8.0,2.0,3.0,1.0,6.0,4.0,11.0,13.0,17.0,12.0,C Pawson
+02/12/2026,Liverpool,Sunderland,2.0,1.0,H,10.0,2.0,1.0,1.0,7.0,2.0,6.0,8.0,27.0,10.0,L Smith
+02/12/2026,Man City,Leeds,2.0,0.0,H,5.0,5.0,0.0,0.0,3.0,1.0,9.0,13.0,11.0,9.0,C Kavanagh
+02/12/2026,Newcastle,Man United,2.0,1.0,H,4.0,3.0,3.0,3.0,5.0,3.0,15.0,11.0,12.0,13.0,D England
+03/12/2026,Tottenham,Fulham,1.0,1.0,D,,,,,,,,,,,

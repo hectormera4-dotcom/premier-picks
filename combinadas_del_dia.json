@@ -1,1 +1,80 @@
-[]
+[
+  {
+    "nombre": "Combinada #1",
+    "es_gratis": true,
+    "partidos": [
+      {
+        "fecha": "2026-12-04 20:00:00",
+        "local": "Alaves",
+        "visitante": "Espanyol",
+        "escudo_local": "https://crests.football-data.org/263.png",
+        "escudo_visitante": "https://crests.football-data.org/80.png",
+        "pick_recomendado": "Hándicap asiático +1.5: Alaves",
+        "pick_probabilidad": 84.2,
+        "liga": "la_liga"
+      },
+      {
+        "fecha": "2026-12-04 19:00:00",
+        "local": "Telstar",
+        "visitante": "Groningen",
+        "escudo_local": "https://crests.football-data.org/1912.png",
+        "escudo_visitante": "https://crests.football-data.org/677.png",
+        "pick_recomendado": "Over 7.5 corners",
+        "pick_probabilidad": 82.1,
+        "liga": "eredivisie"
+      },
+      {
+        "fecha": "2026-12-04 19:45:00",
+        "local": "Toulouse",
+        "visitante": "Paris SG",
+        "escudo_local": "https://crests.football-data.org/511.png",
+        "escudo_visitante": "https://crests.football-data.org/524.png",
+        "pick_recomendado": "Over 1.5 goles",
+        "pick_probabilidad": 81.7,
+        "liga": "ligue_1"
+      }
+    ],
+    "probabilidad_combinada": 56.5,
+    "cuota_combinada": 1.67,
+    "liga": "mixta"
+  },
+  {
+    "nombre": "Combinada #2",
+    "es_gratis": false,
+    "partidos": [
+      {
+        "fecha": "2026-12-04 19:45:00",
+        "local": "Bologna",
+        "visitante": "Roma",
+        "escudo_local": "https://crests.football-data.org/103.png",
+        "escudo_visitante": "https://crests.football-data.org/100.png",
+        "pick_recomendado": "Under 11.5 corners",
+        "pick_probabilidad": 81.1,
+        "liga": "serie_a"
+      },
+      {
+        "fecha": "2026-12-04 20:00:00",
+        "local": "Sheffield United",
+        "visitante": "West Ham",
+        "escudo_local": "https://crests.football-data.org/356.png",
+        "escudo_visitante": "https://crests.football-data.org/563.png",
+        "pick_recomendado": "Over 1.5 goles + Over 5.5 corners",
+        "pick_probabilidad": 81.1,
+        "liga": "championship"
+      },
+      {
+        "fecha": "2026-12-04 19:30:00",
+        "local": "Bayern Munich",
+        "visitante": "Paderborn",
+        "escudo_local": "https://crests.football-data.org/5.png",
+        "escudo_visitante": "https://crests.football-data.org/29.png",
+        "pick_recomendado": "Local gana + Over 1.5 goles",
+        "pick_probabilidad": 80.8,
+        "liga": "bundesliga"
+      }
+    ],
+    "probabilidad_combinada": 53.1,
+    "cuota_combinada": 1.78,
+    "liga": "mixta"
+  }
+]

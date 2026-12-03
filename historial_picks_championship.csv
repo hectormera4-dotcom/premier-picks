@@ -190,3 +190,4 @@ fecha_partido,local,visitante,pick_recomendado,es_combo,pick_probabilidad,pick_c
 2026-11-28 15:00:00,West Ham,Stoke,Hándicap asiático +0.5: West Ham,False,80.1,1.15,2026-11-28,1.0-0.0,True
 2026-11-28 15:00:00,West Brom,Bristol City,Más tiros totales: West Brom,False,81.6,1.13,2026-11-28,1.0-0.0,True
 2026-11-29 12:00:00,Swansea,Cardiff,Hándicap asiático +0.5: Swansea,False,80.9,1.14,2026-11-29,3.0-0.0,True
+2026-12-04 20:00:00,Sheffield United,West Ham,Over 1.5 goles + Over 5.5 corners,True,81.1,1.13,2026-12-03,,

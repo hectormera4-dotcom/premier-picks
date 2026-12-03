@@ -97,3 +97,4 @@ fecha_partido,local,visitante,pick_recomendado,es_combo,pick_probabilidad,pick_c
 2026-11-29 14:30:00,Freiburg,RB Leipzig,Over 1.5 goles,False,81.6,1.13,2026-11-29,2-2,True
 2026-11-29 16:30:00,Hoffenheim,Augsburg,Over 7.5 corners,False,80.5,1.14,2026-11-29,0-4,True
 2026-11-29 18:30:00,Dortmund,Leverkusen,Under 11.5 corners,False,80.1,1.15,2026-11-29,1-2,True
+2026-12-04 19:30:00,Bayern Munich,Paderborn,Local gana + Over 1.5 goles,True,80.8,1.14,2026-12-03,,
