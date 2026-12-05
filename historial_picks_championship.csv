@@ -191,3 +191,13 @@ fecha_partido,local,visitante,pick_recomendado,es_combo,pick_probabilidad,pick_c
 2026-11-28 15:00:00,West Brom,Bristol City,Más tiros totales: West Brom,False,81.6,1.13,2026-11-28,1.0-0.0,True
 2026-11-29 12:00:00,Swansea,Cardiff,Hándicap asiático +0.5: Swansea,False,80.9,1.14,2026-11-29,3.0-0.0,True
 2026-12-04 20:00:00,Sheffield United,West Ham,Over 1.5 goles + Over 5.5 corners,True,81.1,1.13,2026-12-03,,
+2026-12-05 12:30:00,Bristol City,Swansea,Under 12.5 corners,False,81.5,1.13,2026-12-05,,
+2026-12-05 12:30:00,Bolton,Blackburn,Over 7.5 corners,False,86.0,1.06,2026-12-05,,
+2026-12-05 12:30:00,Watford,Millwall,Over 7.5 corners,False,82.3,1.11,2026-12-05,,
+2026-12-05 12:30:00,Middlesbrough,Derby,Más corners: Middlesbrough,False,80.8,1.14,2026-12-05,,
+2026-12-05 15:00:00,Cardiff,Lincoln,Over 8.5 corners,False,86.2,1.06,2026-12-05,,
+2026-12-05 15:00:00,Norwich,Wrexham,Under 12.5 corners,False,81.7,1.12,2026-12-05,,
+2026-12-05 15:00:00,Charlton,Birmingham,Under 12.5 corners,False,82.4,1.11,2026-12-05,,
+2026-12-05 15:00:00,Wolves,Southampton,Over 1.5 goles,False,80.6,1.14,2026-12-05,,
+2026-12-05 15:00:00,Portsmouth,West Brom,Under 13.5 corners,False,81.9,1.12,2026-12-05,,
+2026-12-05 15:00:00,Stoke,QPR,Over 7.5 corners,False,81.9,1.12,2026-12-05,,
