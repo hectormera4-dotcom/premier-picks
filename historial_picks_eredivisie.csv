@@ -95,5 +95,9 @@ fecha_partido,local,visitante,pick_recomendado,es_combo,pick_probabilidad,pick_c
 2026-12-04 19:00:00,Telstar,Groningen,Over 7.5 corners,False,82.1,1.12,2026-12-03,,
 2026-12-05 15:30:00,Willem II,Feyenoord,Doble oportunidad X2 + Over 6.5 corners,True,80.8,1.14,2026-12-05,,
 2026-12-05 17:45:00,Sparta Rotterdam,Nijmegen,Under 13.5 corners,False,81.0,1.13,2026-12-05,,
-2026-12-05 19:00:00,AZ Alkmaar,PSV Eindhoven,Over 1.5 goles,False,84.9,1.08,2026-12-05,,
-2026-12-05 20:00:00,For Sittard,Zwolle,Over 1.5 goles,False,80.1,1.15,2026-12-05,,
+2026-12-05 19:00:00,AZ Alkmaar,PSV Eindhoven,Over 1.5 goles,False,84.9,1.08,2026-12-05,1-2,True
+2026-12-05 20:00:00,For Sittard,Zwolle,Over 1.5 goles,False,80.1,1.15,2026-12-05,0-0,False
+2026-12-06 11:15:00,Heerenveen,Cambuur,Más corners: Heerenveen,False,80.3,1.15,2026-12-06,,
+2026-12-06 13:30:00,Ajax,Utrecht,Under 11.5 corners,False,80.9,1.14,2026-12-06,,
+2026-12-06 13:30:00,Go Ahead Eagles,Twente,Under 13.5 corners,False,80.8,1.14,2026-12-06,,
+2026-12-06 15:45:00,Den Haag,Excelsior,Over 1.5 goles + Under 12.5 corners,True,81.1,1.13,2026-12-06,,
