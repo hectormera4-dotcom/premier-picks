@@ -136,6 +136,6 @@ fecha_partido,local,visitante,pick_recomendado,es_combo,pick_probabilidad,pick_c
 2026-12-05 15:00:00,Aston Villa,Crystal Palace,Over 7.5 corners,False,81.3,1.13,2026-12-05,,
 2026-12-05 17:30:00,Nott'm Forest,Brighton,Over 6.5 corners,False,82.1,1.12,2026-12-05,,
 2026-12-05 20:00:00,Brentford,Man City,Más corners: Man City,False,82.3,1.11,2026-12-05,,
-2026-12-06 14:00:00,Newcastle,Sunderland,Doble oportunidad 1X,False,81.8,1.12,2026-12-06,,
+2026-12-06 14:00:00,Newcastle,Sunderland,Doble oportunidad 1X,False,81.8,1.12,2026-12-06,0.0-1.0,False
 2026-12-06 14:00:00,Everton,Fulham,Under 12.5 corners,False,82.0,1.12,2026-12-06,,
 2026-12-06 16:30:00,Tottenham,Arsenal,Over 7.5 corners,False,81.7,1.12,2026-12-06,,
