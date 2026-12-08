@@ -119,13 +119,13 @@ fecha_partido,local,visitante,pick_recomendado,es_combo,pick_probabilidad,pick_c
 2026-11-29 19:45:00,Como,Juventus,Under 10.5 corners,False,80.0,1.15,2026-11-29,3.0-0.0,False
 2026-11-30 17:30:00,Lecce,Atalanta,Doble oportunidad X2 + Under 13.5 corners,True,80.6,1.14,2026-11-30,1.0-2.0,True
 2026-11-30 19:45:00,Cagliari,Milan,Under 12.5 corners,False,81.9,1.12,2026-11-30,0.0-1.0,True
-2026-12-04 19:45:00,Bologna,Roma,Under 11.5 corners,False,81.1,1.13,2026-12-03,,
-2026-12-05 14:00:00,Monza,Como,Over 5.5 corners,False,83.1,1.1,2026-12-05,,
-2026-12-05 17:00:00,Frosinone,Inter,Over 1.5 goles + Over 6.5 corners,True,80.4,1.14,2026-12-05,,
-2026-12-05 19:45:00,Napoli,Lecce,Doble oportunidad 1X + Over 5.5 corners,True,81.1,1.13,2026-12-05,,
-2026-12-06 11:30:00,Genoa,Torino,Under 11.5 corners,False,84.8,1.08,2026-12-06,,
+2026-12-04 19:45:00,Bologna,Roma,Under 11.5 corners,False,81.1,1.13,2026-12-03,1.0-0.0,False
+2026-12-05 14:00:00,Monza,Como,Over 5.5 corners,False,83.1,1.1,2026-12-05,2.0-0.0,True
+2026-12-05 17:00:00,Frosinone,Inter,Over 1.5 goles + Over 6.5 corners,True,80.4,1.14,2026-12-05,4.0-4.0,True
+2026-12-05 19:45:00,Napoli,Lecce,Doble oportunidad 1X + Over 5.5 corners,True,81.1,1.13,2026-12-05,0.0-1.0,False
+2026-12-06 11:30:00,Genoa,Torino,Under 11.5 corners,False,84.8,1.08,2026-12-06,2.0-2.0,True
 2026-12-06 14:00:00,Lazio,Atalanta,Hándicap asiático +1.5: Lazio,False,80.7,1.14,2026-12-06,2.0-2.0,True
-2026-12-06 17:00:00,Juventus,Udinese,Under 13.5 corners,False,80.7,1.14,2026-12-06,,
+2026-12-06 17:00:00,Juventus,Udinese,Under 13.5 corners,False,80.7,1.14,2026-12-06,4.0-0.0,True
 2026-12-06 19:45:00,Milan,Parma,Doble oportunidad 1X,False,83.7,1.09,2026-12-06,1.0-0.0,True
-2026-12-07 17:30:00,Venezia,Sassuolo,Hándicap asiático +1.5: Venezia,False,81.8,1.12,2026-12-07,,
-2026-12-07 19:45:00,Fiorentina,Cagliari,Over 6.5 corners,False,80.5,1.14,2026-12-07,,
+2026-12-07 17:30:00,Venezia,Sassuolo,Hándicap asiático +1.5: Venezia,False,81.8,1.12,2026-12-07,2.0-1.0,True
+2026-12-07 19:45:00,Fiorentina,Cagliari,Over 6.5 corners,False,80.5,1.14,2026-12-07,3.0-1.0,True

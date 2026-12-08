@@ -130,12 +130,12 @@ fecha_partido,local,visitante,pick_recomendado,es_combo,pick_probabilidad,pick_c
 2026-12-02 20:15:00,Bournemouth,Brighton,Under 13.5 corners,False,85.0,1.08,2026-12-02,0.0-0.0,True
 2026-12-03 20:00:00,Tottenham,Fulham,Over 8.5 corners,False,81.3,1.13,2026-12-02,1.0-1.0,False
 2026-12-05 12:30:00,Chelsea,Liverpool,Over 1.5 goles,False,81.7,1.12,2026-12-05,3.0-0.0,True
-2026-12-05 15:00:00,Man United,Coventry,Doble oportunidad 1X + Under 12.5 corners,True,80.3,1.15,2026-12-05,,
+2026-12-05 15:00:00,Man United,Coventry,Doble oportunidad 1X + Under 12.5 corners,True,80.3,1.15,2026-12-05,3.0-1.0,True
 2026-12-05 15:00:00,Leeds,Ipswich,Doble oportunidad 1X,False,80.8,1.14,2026-12-05,2.0-1.0,True
-2026-12-05 15:00:00,Bournemouth,Hull,Over 8.5 corners,False,80.2,1.15,2026-12-05,,
-2026-12-05 15:00:00,Aston Villa,Crystal Palace,Over 7.5 corners,False,81.3,1.13,2026-12-05,,
-2026-12-05 17:30:00,Nott'm Forest,Brighton,Over 6.5 corners,False,82.1,1.12,2026-12-05,,
-2026-12-05 20:00:00,Brentford,Man City,Más corners: Man City,False,82.3,1.11,2026-12-05,,
+2026-12-05 15:00:00,Bournemouth,Hull,Over 8.5 corners,False,80.2,1.15,2026-12-05,0.0-2.0,True
+2026-12-05 15:00:00,Aston Villa,Crystal Palace,Over 7.5 corners,False,81.3,1.13,2026-12-05,3.0-3.0,True
+2026-12-05 17:30:00,Nott'm Forest,Brighton,Over 6.5 corners,False,82.1,1.12,2026-12-05,0.0-0.0,True
+2026-12-05 20:00:00,Brentford,Man City,Más corners: Man City,False,82.3,1.11,2026-12-05,1.0-1.0,False
 2026-12-06 14:00:00,Newcastle,Sunderland,Doble oportunidad 1X,False,81.8,1.12,2026-12-06,0.0-1.0,False
-2026-12-06 14:00:00,Everton,Fulham,Under 12.5 corners,False,82.0,1.12,2026-12-06,,
-2026-12-06 16:30:00,Tottenham,Arsenal,Over 7.5 corners,False,81.7,1.12,2026-12-06,,
+2026-12-06 14:00:00,Everton,Fulham,Under 12.5 corners,False,82.0,1.12,2026-12-06,2.0-2.0,False
+2026-12-06 16:30:00,Tottenham,Arsenal,Over 7.5 corners,False,81.7,1.12,2026-12-06,1.0-1.0,False

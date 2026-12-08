@@ -98,11 +98,11 @@ fecha_partido,local,visitante,pick_recomendado,es_combo,pick_probabilidad,pick_c
 2026-11-29 16:30:00,Hoffenheim,Augsburg,Over 7.5 corners,False,80.5,1.14,2026-11-29,0-4,True
 2026-11-29 18:30:00,Dortmund,Leverkusen,Under 11.5 corners,False,80.1,1.15,2026-11-29,1-2,True
 2026-12-04 19:30:00,Bayern Munich,Paderborn,Local gana + Over 1.5 goles,True,80.8,1.14,2026-12-03,1-0,False
-2026-12-05 14:30:00,Union Berlin,Hamburg,Over 6.5 corners,False,81.1,1.13,2026-12-05,,
-2026-12-05 14:30:00,Leverkusen,M'gladbach,Doble oportunidad 1X + Over 5.5 corners,True,80.5,1.14,2026-12-05,,
-2026-12-05 14:30:00,RB Leipzig,Mainz,Under 12.5 corners,False,82.3,1.12,2026-12-05,,
-2026-12-05 14:30:00,Freiburg,Hoffenheim,Over 6.5 corners,False,80.1,1.15,2026-12-05,,
-2026-12-05 14:30:00,Augsburg,FC Koln,Under 13.5 corners,False,82.0,1.12,2026-12-05,,
-2026-12-05 17:30:00,Ein Frankfurt,Werder Bremen,Más tiros totales: Ein Frankfurt,False,80.1,1.15,2026-12-05,,
+2026-12-05 14:30:00,Union Berlin,Hamburg,Over 6.5 corners,False,81.1,1.13,2026-12-05,1-2,True
+2026-12-05 14:30:00,Leverkusen,M'gladbach,Doble oportunidad 1X + Over 5.5 corners,True,80.5,1.14,2026-12-05,3-1,True
+2026-12-05 14:30:00,RB Leipzig,Mainz,Under 12.5 corners,False,82.3,1.12,2026-12-05,1-3,True
+2026-12-05 14:30:00,Freiburg,Hoffenheim,Over 6.5 corners,False,80.1,1.15,2026-12-05,1-1,True
+2026-12-05 14:30:00,Augsburg,FC Koln,Under 13.5 corners,False,82.0,1.12,2026-12-05,2-0,True
+2026-12-05 17:30:00,Ein Frankfurt,Werder Bremen,Más tiros totales: Ein Frankfurt,False,80.1,1.15,2026-12-05,2-1,True
 2026-12-06 14:30:00,Schalke 04,Dortmund,Doble oportunidad X2,False,81.4,1.13,2026-12-06,0-1,True
-2026-12-06 16:30:00,Elversberg,Stuttgart,Over 2.5 goles + Over 5.5 corners,True,80.4,1.14,2026-12-06,,
+2026-12-06 16:30:00,Elversberg,Stuttgart,Over 2.5 goles + Over 5.5 corners,True,80.4,1.14,2026-12-06,5-2,True

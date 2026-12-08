@@ -5069,13 +5069,13 @@ Date,HomeTeam,AwayTeam,FTHG,FTAG,FTR,HC,AC,HY,AY,HST,AST,HF,AF,HS,AS,Referee
 02/12/2026,Man City,Leeds,2.0,0.0,H,5.0,5.0,0.0,0.0,3.0,1.0,9.0,13.0,11.0,9.0,C Kavanagh
 02/12/2026,Newcastle,Man United,2.0,1.0,H,4.0,3.0,3.0,3.0,5.0,3.0,15.0,11.0,12.0,13.0,D England
 03/12/2026,Tottenham,Fulham,1.0,1.0,D,5.0,1.0,1.0,2.0,1.0,2.0,15.0,8.0,12.0,9.0,P Tierney
-05/12/2026,Aston Villa,Crystal Palace,3.0,3.0,D,,,,,,,,,,,
-05/12/2026,Bournemouth,Hull,0.0,2.0,A,,,,,,,,,,,
-05/12/2026,Brentford,Man City,1.0,1.0,D,,,,,,,,,,,
-05/12/2026,Chelsea,Liverpool,3.0,0.0,H,,,,,,,,,,,
-05/12/2026,Leeds,Ipswich,2.0,1.0,H,,,,,,,,,,,
-05/12/2026,Man United,Coventry,3.0,1.0,H,,,,,,,,,,,
-05/12/2026,Nott'm Forest,Brighton,0.0,0.0,D,,,,,,,,,,,
-06/12/2026,Everton,Fulham,2.0,2.0,D,,,,,,,,,,,
-06/12/2026,Newcastle,Sunderland,0.0,1.0,A,,,,,,,,,,,
-06/12/2026,Tottenham,Arsenal,1.0,1.0,D,,,,,,,,,,,
+05/12/2026,Aston Villa,Crystal Palace,3.0,3.0,D,12.0,0.0,1.0,5.0,7.0,4.0,9.0,12.0,22.0,5.0,S Attwell
+05/12/2026,Bournemouth,Hull,0.0,2.0,A,13.0,2.0,1.0,2.0,8.0,4.0,10.0,9.0,24.0,6.0,J Brooks
+05/12/2026,Brentford,Man City,1.0,1.0,D,7.0,4.0,1.0,1.0,4.0,7.0,19.0,15.0,14.0,17.0,J Gillett
+05/12/2026,Chelsea,Liverpool,3.0,0.0,H,7.0,3.0,4.0,5.0,10.0,2.0,13.0,13.0,23.0,9.0,S Hooper
+05/12/2026,Leeds,Ipswich,2.0,1.0,H,3.0,2.0,2.0,3.0,3.0,1.0,14.0,12.0,10.0,6.0,J Smith
+05/12/2026,Man United,Coventry,3.0,1.0,H,4.0,5.0,1.0,2.0,10.0,6.0,14.0,10.0,25.0,10.0,A Madley
+05/12/2026,Nott'm Forest,Brighton,0.0,0.0,D,5.0,4.0,1.0,2.0,2.0,1.0,9.0,10.0,14.0,16.0,C Kavanagh
+06/12/2026,Everton,Fulham,2.0,2.0,D,11.0,5.0,1.0,2.0,6.0,6.0,5.0,12.0,20.0,15.0,S Barrott
+06/12/2026,Newcastle,Sunderland,0.0,1.0,A,16.0,0.0,3.0,3.0,4.0,3.0,13.0,16.0,20.0,5.0,P Tierney
+06/12/2026,Tottenham,Arsenal,1.0,1.0,D,3.0,3.0,2.0,1.0,4.0,4.0,16.0,12.0,13.0,10.0,M Oliver
