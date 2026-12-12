@@ -107,3 +107,8 @@ fecha_partido,local,visitante,pick_recomendado,es_combo,pick_probabilidad,pick_c
 2026-12-06 16:15:00,Rennes,Brest,Más corners: Rennes,False,81.2,1.13,2026-12-06,4.0-3.0,True
 2026-12-06 19:45:00,Marseille,Nice,Over 6.5 corners,False,81.1,1.13,2026-12-06,1.0-0.0,True
 2026-12-11 19:45:00,Auxerre,Toulouse,Over 6.5 corners,False,82.9,1.11,2026-12-11,,
+2026-12-12 16:15:00,Paris SG,Paris FC,Over 7.5 corners,False,81.1,1.13,2026-12-12,,
+2026-12-12 19:45:00,Nice,Lens,Hándicap asiático +1.5: Nice,False,81.0,1.13,2026-12-12,,
+2026-12-12 19:45:00,Angers,Strasbourg,Under 10.5 corners,False,80.2,1.15,2026-12-12,,
+2026-12-12 19:45:00,Brest,Troyes,Doble oportunidad 1X + Under 13.5 corners,True,80.2,1.15,2026-12-12,,
+2026-12-12 19:45:00,Le Havre,Le Mans,Under 9.5 corners,False,81.2,1.13,2026-12-12,,

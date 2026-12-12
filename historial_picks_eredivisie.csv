@@ -101,3 +101,6 @@ fecha_partido,local,visitante,pick_recomendado,es_combo,pick_probabilidad,pick_c
 2026-12-06 13:30:00,Ajax,Utrecht,Under 11.5 corners,False,80.9,1.14,2026-12-06,4-0,False
 2026-12-06 13:30:00,Go Ahead Eagles,Twente,Under 13.5 corners,False,80.8,1.14,2026-12-06,3-2,True
 2026-12-06 15:45:00,Den Haag,Excelsior,Over 1.5 goles + Under 12.5 corners,True,81.1,1.13,2026-12-06,,
+2026-12-12 15:30:00,Utrecht,For Sittard,Under 12.5 corners,False,81.9,1.12,2026-12-12,,
+2026-12-12 17:45:00,Heerenveen,Go Ahead Eagles,Hándicap asiático +0.5: Heerenveen,False,81.0,1.13,2026-12-12,,
+2026-12-12 20:00:00,Zwolle,Excelsior,Hándicap asiático +1.5: Zwolle,False,83.8,1.09,2026-12-12,,
