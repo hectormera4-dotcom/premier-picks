@@ -110,5 +110,8 @@ fecha_partido,local,visitante,pick_recomendado,es_combo,pick_probabilidad,pick_c
 2026-12-12 14:30:00,Paderborn,Elversberg,Over 1.5 goles + Over 6.5 corners,True,81.0,1.13,2026-12-12,,
 2026-12-12 14:30:00,Stuttgart,Union Berlin,Under 12.5 corners,False,80.8,1.14,2026-12-12,,
 2026-12-12 14:30:00,Dortmund,Augsburg,Over 1.5 goles + Over 5.5 corners,True,80.6,1.14,2026-12-12,,
-2026-12-12 14:30:00,FC Koln,RB Leipzig,Over 1.5 goles,False,80.6,1.14,2026-12-12,,
+2026-12-12 14:30:00,FC Koln,RB Leipzig,Over 1.5 goles,False,80.6,1.14,2026-12-12,4-1,True
 2026-12-12 17:30:00,M'gladbach,Ein Frankfurt,Over 6.5 corners,False,81.9,1.12,2026-12-12,,
+2026-12-13 14:30:00,Mainz,Freiburg,Under 11.5 corners,False,83.0,1.1,2026-12-13,,
+2026-12-13 16:30:00,Hoffenheim,Bayern Munich,Over 1.5 goles + Over 5.5 corners,True,82.1,1.12,2026-12-13,,
+2026-12-13 18:30:00,Werder Bremen,Leverkusen,Over 1.5 goles,False,82.6,1.11,2026-12-13,,
