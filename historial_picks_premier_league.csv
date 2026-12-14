@@ -145,6 +145,7 @@ fecha_partido,local,visitante,pick_recomendado,es_combo,pick_probabilidad,pick_c
 2026-12-12 17:30:00,Man City,Chelsea,Over 6.5 corners,False,81.5,1.13,2026-12-12,,
 2026-12-13 14:00:00,Sunderland,Nott'm Forest,Under 11.5 corners,False,84.7,1.08,2026-12-13,,
 2026-12-13 14:00:00,Brighton,Everton,Over 7.5 corners,False,80.5,1.14,2026-12-13,,
-2026-12-13 14:00:00,Arsenal,Bournemouth,Over 1.5 goles,False,81.5,1.13,2026-12-13,,
+2026-12-13 14:00:00,Arsenal,Bournemouth,Over 1.5 goles,False,81.5,1.13,2026-12-13,4.0-1.0,True
 2026-12-13 16:30:00,Coventry,Aston Villa,Over 6.5 corners,False,80.3,1.15,2026-12-13,,
-2026-12-13 19:00:00,Crystal Palace,Man United,Hándicap asiático +1.5: Crystal Palace,False,81.1,1.13,2026-12-13,,
+2026-12-13 19:00:00,Crystal Palace,Man United,Hándicap asiático +1.5: Crystal Palace,False,81.1,1.13,2026-12-13,2.0-1.0,True
+2026-12-14 20:00:00,Hull,Tottenham,Over 6.5 corners,False,81.5,1.13,2026-12-14,,

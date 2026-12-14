@@ -113,5 +113,5 @@ fecha_partido,local,visitante,pick_recomendado,es_combo,pick_probabilidad,pick_c
 2026-12-12 19:45:00,Brest,Troyes,Doble oportunidad 1X + Under 13.5 corners,True,80.2,1.15,2026-12-12,,
 2026-12-12 19:45:00,Le Havre,Le Mans,Under 9.5 corners,False,81.2,1.13,2026-12-12,,
 2026-12-13 14:00:00,Lorient,Lille,Under 12.5 corners,False,87.2,1.05,2026-12-13,,
-2026-12-13 16:15:00,Rennes,Monaco,Over 1.5 goles,False,81.4,1.13,2026-12-13,,
+2026-12-13 16:15:00,Rennes,Monaco,Over 1.5 goles,False,81.4,1.13,2026-12-13,4.0-2.0,True
 2026-12-13 19:45:00,Lyon,Marseille,Under 12.5 corners,False,81.1,1.13,2026-12-13,,

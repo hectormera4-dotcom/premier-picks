@@ -133,7 +133,9 @@ fecha_partido,local,visitante,pick_recomendado,es_combo,pick_probabilidad,pick_c
 2026-12-12 14:00:00,Cagliari,Venezia,Doble oportunidad 1X,False,80.5,1.14,2026-12-12,0.0-0.0,True
 2026-12-12 17:00:00,Lecce,Sassuolo,Under 13.5 corners,False,85.7,1.07,2026-12-12,,
 2026-12-12 19:45:00,Como,Bologna,Más tiros totales: Como,False,86.9,1.05,2026-12-12,,
-2026-12-13 11:30:00,Lazio,Roma,Hándicap asiático +1.5: Lazio,False,82.4,1.11,2026-12-13,,
+2026-12-13 11:30:00,Lazio,Roma,Hándicap asiático +1.5: Lazio,False,82.4,1.11,2026-12-13,2.0-1.0,True
 2026-12-13 14:00:00,Inter,Torino,Doble oportunidad 1X + Over 5.5 corners,True,80.0,1.15,2026-12-13,,
 2026-12-13 17:00:00,Parma,Fiorentina,Over 5.5 corners,False,80.4,1.14,2026-12-13,,
 2026-12-13 19:45:00,Napoli,Milan,Over 6.5 corners,False,81.4,1.13,2026-12-13,,
+2026-12-14 17:30:00,Atalanta,Genoa,Under 12.5 corners,False,82.0,1.12,2026-12-14,,
+2026-12-14 19:45:00,Juventus,Monza,Doble oportunidad 1X + Under 13.5 corners,True,80.6,1.14,2026-12-14,,
