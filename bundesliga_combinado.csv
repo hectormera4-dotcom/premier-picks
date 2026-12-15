@@ -4085,12 +4085,12 @@ Date,HomeTeam,AwayTeam,FTHG,FTAG,FTR,HC,AC,HY,AY,HST,AST,HF,AF,HS,AS
 05/12/2026,Union Berlin,Hamburg,1,2,A,3.0,4.0,2.0,1.0,4.0,6.0,9.0,12.0,22.0,14.0
 06/12/2026,Elversberg,Stuttgart,5,2,H,6.0,7.0,3.0,2.0,11.0,4.0,12.0,10.0,24.0,21.0
 06/12/2026,Schalke 04,Dortmund,0,1,A,2.0,4.0,3.0,1.0,3.0,2.0,7.0,10.0,15.0,15.0
-11/12/2026,Hamburg,Schalke 04,1,3,A,,,,,,,,,,
-12/12/2026,Dortmund,Augsburg,4,2,H,,,,,,,,,,
-12/12/2026,FC Koln,RB Leipzig,4,1,H,,,,,,,,,,
-12/12/2026,M'gladbach,Ein Frankfurt,2,2,D,,,,,,,,,,
-12/12/2026,Paderborn,Elversberg,1,4,A,,,,,,,,,,
-12/12/2026,Stuttgart,Union Berlin,2,1,H,,,,,,,,,,
-13/12/2026,Hoffenheim,Bayern Munich,3,1,H,,,,,,,,,,
-13/12/2026,Mainz,Freiburg,1,4,A,,,,,,,,,,
-13/12/2026,Werder Bremen,Leverkusen,0,3,A,,,,,,,,,,
+11/12/2026,Hamburg,Schalke 04,1,3,A,7.0,1.0,3.0,2.0,7.0,3.0,10.0,21.0,15.0,8.0
+12/12/2026,Dortmund,Augsburg,4,2,H,10.0,8.0,2.0,2.0,7.0,6.0,12.0,9.0,11.0,18.0
+12/12/2026,FC Koln,RB Leipzig,4,1,H,4.0,13.0,2.0,1.0,9.0,8.0,7.0,12.0,16.0,30.0
+12/12/2026,M'gladbach,Ein Frankfurt,2,2,D,2.0,12.0,5.0,5.0,4.0,7.0,10.0,7.0,18.0,23.0
+12/12/2026,Paderborn,Elversberg,1,4,A,2.0,8.0,2.0,2.0,4.0,9.0,14.0,6.0,15.0,19.0
+12/12/2026,Stuttgart,Union Berlin,2,1,H,9.0,3.0,1.0,5.0,9.0,1.0,6.0,10.0,27.0,7.0
+13/12/2026,Hoffenheim,Bayern Munich,3,1,H,4.0,3.0,3.0,0.0,9.0,2.0,9.0,7.0,19.0,8.0
+13/12/2026,Mainz,Freiburg,1,4,A,6.0,3.0,4.0,1.0,6.0,9.0,15.0,3.0,11.0,14.0
+13/12/2026,Werder Bremen,Leverkusen,0,3,A,3.0,6.0,3.0,2.0,3.0,5.0,9.0,8.0,10.0,18.0
