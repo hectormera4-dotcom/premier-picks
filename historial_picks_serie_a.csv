@@ -139,3 +139,5 @@ fecha_partido,local,visitante,pick_recomendado,es_combo,pick_probabilidad,pick_c
 2026-12-13 19:45:00,Napoli,Milan,Over 6.5 corners,False,81.4,1.13,2026-12-13,1.0-1.0,True
 2026-12-14 17:30:00,Atalanta,Genoa,Under 12.5 corners,False,82.0,1.12,2026-12-14,3.0-0.0,True
 2026-12-14 19:45:00,Juventus,Monza,Doble oportunidad 1X + Under 13.5 corners,True,80.6,1.14,2026-12-14,1.0-2.0,False
+2026-12-18 17:30:00,Frosinone,Lazio,Over 1.5 goles + Over 5.5 corners,True,80.3,1.15,2026-12-18,,
+2026-12-18 19:45:00,Lecce,Inter,Over 1.5 goles,False,80.4,1.14,2026-12-18,,
