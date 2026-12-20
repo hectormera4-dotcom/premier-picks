@@ -4,87 +4,87 @@
     "es_gratis": true,
     "partidos": [
       {
-        "fecha": "2026-12-19 12:30:00",
-        "local": "Millwall",
-        "visitante": "Charlton",
-        "escudo_local": "https://crests.football-data.org/384.png",
-        "escudo_visitante": "https://crests.football-data.org/348.png",
-        "pick_recomendado": "Hándicap asiático +0.5: Millwall",
-        "pick_probabilidad": 83.1,
-        "liga": "championship"
+        "fecha": "2026-12-20 17:00:00",
+        "local": "Genoa",
+        "visitante": "Udinese",
+        "escudo_local": "https://crests.football-data.org/107.png",
+        "escudo_visitante": "https://crests.football-data.org/115.png",
+        "pick_recomendado": "Over 6.5 corners",
+        "pick_probabilidad": 83.2,
+        "liga": "serie_a"
       },
       {
-        "fecha": "2026-12-19 15:00:00",
-        "local": "Wrexham",
-        "visitante": "QPR",
-        "escudo_local": "https://crests.football-data.org/404.png",
-        "escudo_visitante": "https://crests.football-data.org/69.png",
+        "fecha": "2026-12-20 17:30:00",
+        "local": "Alaves",
+        "visitante": "Elche",
+        "escudo_local": "https://crests.football-data.org/263.png",
+        "escudo_visitante": "https://crests.football-data.org/285.png",
         "pick_recomendado": "Over 6.5 corners",
-        "pick_probabilidad": 83.1,
-        "liga": "championship"
+        "pick_probabilidad": 83.0,
+        "liga": "la_liga"
       },
       {
-        "fecha": "2026-12-19 15:00:00",
-        "local": "Norwich",
-        "visitante": "Wolves",
-        "escudo_local": "https://crests.football-data.org/68.png",
-        "escudo_visitante": "https://crests.football-data.org/76.png",
-        "pick_recomendado": "Over 6.5 corners",
-        "pick_probabilidad": 82.7,
-        "liga": "championship"
+        "fecha": "2026-12-20 14:00:00",
+        "local": "Sunderland",
+        "visitante": "Crystal Palace",
+        "escudo_local": "https://crests.football-data.org/71.png",
+        "escudo_visitante": "https://crests.football-data.org/354.png",
+        "pick_recomendado": "Over 5.5 corners",
+        "pick_probabilidad": 83.0,
+        "liga": "premier_league"
       }
     ],
-    "probabilidad_combinada": 57.1,
-    "cuota_combinada": 1.65,
-    "liga": "championship"
+    "probabilidad_combinada": 57.3,
+    "cuota_combinada": 1.64,
+    "liga": "mixta"
   },
   {
     "nombre": "Combinada #2",
     "es_gratis": false,
     "partidos": [
       {
-        "fecha": "2026-12-19 12:30:00",
-        "local": "Brentford",
-        "visitante": "Newcastle",
-        "escudo_local": "https://crests.football-data.org/402.png",
-        "escudo_visitante": "https://crests.football-data.org/67.png",
-        "pick_recomendado": "Over 6.5 corners",
-        "pick_probabilidad": 86.6,
-        "liga": "premier_league"
+        "fecha": "2026-12-20 17:30:00",
+        "local": "Getafe",
+        "visitante": "Levante",
+        "escudo_local": "https://crests.football-data.org/82.png",
+        "escudo_visitante": "https://crests.football-data.org/88.png",
+        "pick_recomendado": "Under 11.5 corners",
+        "pick_probabilidad": 84.8,
+        "liga": "la_liga"
       },
       {
-        "fecha": "2026-12-19 20:30:00",
-        "local": "Arouca",
-        "visitante": "Casa Pia",
-        "escudo_local": "https://crests.football-data.org/712.png",
-        "escudo_visitante": "https://crests.football-data.org/6618.png",
-        "pick_recomendado": "Under 13.5 corners",
-        "pick_probabilidad": 85.8,
+        "fecha": "2026-12-20 15:30:00",
+        "local": "Nacional",
+        "visitante": "Moreirense",
+        "escudo_local": "https://crests.football-data.org/5529.png",
+        "escudo_visitante": "https://crests.football-data.org/583.png",
+        "pick_recomendado": "Under 11.5 corners",
+        "pick_probabilidad": 84.7,
         "liga": "primeira_liga"
       },
       {
-        "fecha": "2026-12-19 20:00:00",
-        "local": "Utrecht",
-        "visitante": "Heerenveen",
-        "escudo_local": "https://crests.football-data.org/676.png",
-        "escudo_visitante": "https://crests.football-data.org/673.png",
-        "pick_recomendado": "Under 13.5 corners",
-        "pick_probabilidad": 85.4,
-        "liga": "eredivisie"
+        "fecha": "2026-12-20 11:30:00",
+        "local": "Fiorentina",
+        "visitante": "Bologna",
+        "escudo_local": "https://crests.football-data.org/99.png",
+        "escudo_visitante": "https://crests.football-data.org/103.png",
+        "pick_recomendado": "Under 11.5 corners",
+        "pick_probabilidad": 84.7,
+        "liga": "serie_a"
       },
       {
-        "fecha": "2026-12-19 17:00:00",
-        "local": "Milan",
-        "visitante": "Como",
-        "escudo_local": "https://crests.football-data.org/98.png",
-        "escudo_visitante": "https://crests.football-data.org/7397.png",
-        "pick_recomendado": "Over 5.5 corners",
-        "pick_probabilidad": 84.8,
+        "fecha": "2026-12-20 14:00:00",
+        "local": "Torino",
+        "visitante": "Cagliari",
+        "escudo_local": "https://crests.football-data.org/586.png",
+        "escudo_visitante": "https://crests.football-data.org/104.png",
+        "pick_recomendado": "Under 11.5 corners",
+        "pick_probabilidad": 84.1,
         "liga": "serie_a"
       }
     ],
-    "probabilidad_combinada": 53.8,
-    "cuota_combinada": 1.76,
+    "probabilidad_combinada": 51.2,
+    "cuota_combinada": 1.85,
     "liga": "mixta"
   },
   {
@@ -92,48 +92,38 @@
     "es_gratis": false,
     "partidos": [
       {
-        "fecha": "2026-12-19 15:00:00",
-        "local": "Derby",
-        "visitante": "Lincoln",
-        "escudo_local": "https://crests.football-data.org/342.png",
-        "escudo_visitante": "https://crests.football-data.org/1126.png",
-        "pick_recomendado": "Más tiros totales: Derby",
-        "pick_probabilidad": 84.5,
-        "liga": "championship"
-      },
-      {
-        "fecha": "2026-12-19 18:00:00",
-        "local": "Alverca",
-        "visitante": "Gil Vicente",
-        "escudo_local": "https://crests.football-data.org/7822.png",
-        "escudo_visitante": "https://crests.football-data.org/5533.png",
-        "pick_recomendado": "Under 10.5 corners",
-        "pick_probabilidad": 83.5,
-        "liga": "primeira_liga"
-      },
-      {
-        "fecha": "2026-12-19 17:30:00",
-        "local": "Osasuna",
-        "visitante": "Villarreal",
-        "escudo_local": "https://crests.football-data.org/79.png",
-        "escudo_visitante": "https://crests.football-data.org/94.png",
+        "fecha": "2026-12-20 14:00:00",
+        "local": "Venezia",
+        "visitante": "Monza",
+        "escudo_local": "https://crests.football-data.org/454.png",
+        "escudo_visitante": "https://crests.football-data.org/5911.png",
         "pick_recomendado": "Under 11.5 corners",
-        "pick_probabilidad": 83.4,
+        "pick_probabilidad": 82.6,
+        "liga": "serie_a"
+      },
+      {
+        "fecha": "2026-12-20 20:00:00",
+        "local": "La Coruna",
+        "visitante": "Real Madrid",
+        "escudo_local": "https://crests.football-data.org/560.png",
+        "escudo_visitante": "https://crests.football-data.org/86.png",
+        "pick_recomendado": "Doble oportunidad X2 + Over 5.5 corners",
+        "pick_probabilidad": 82.5,
         "liga": "la_liga"
       },
       {
-        "fecha": "2026-12-19 15:00:00",
-        "local": "Leeds",
-        "visitante": "Fulham",
-        "escudo_local": "https://crests.football-data.org/341.png",
-        "escudo_visitante": "https://crests.football-data.org/63.png",
-        "pick_recomendado": "Under 12.5 corners",
-        "pick_probabilidad": 83.3,
-        "liga": "premier_league"
+        "fecha": "2026-12-20 13:00:00",
+        "local": "Vallecano",
+        "visitante": "Malaga",
+        "escudo_local": "https://crests.football-data.org/87.png",
+        "escudo_visitante": "https://crests.football-data.org/84.png",
+        "pick_recomendado": "Doble oportunidad 1X + Over 5.5 corners",
+        "pick_probabilidad": 82.5,
+        "liga": "la_liga"
       }
     ],
-    "probabilidad_combinada": 49.0,
-    "cuota_combinada": 1.94,
+    "probabilidad_combinada": 56.2,
+    "cuota_combinada": 1.68,
     "liga": "mixta"
   },
   {
@@ -141,38 +131,38 @@
     "es_gratis": false,
     "partidos": [
       {
-        "fecha": "2026-12-19 19:45:00",
-        "local": "Roma",
-        "visitante": "Juventus",
-        "escudo_local": "https://crests.football-data.org/100.png",
-        "escudo_visitante": "https://crests.football-data.org/109.png",
-        "pick_recomendado": "Hándicap asiático +0.5: Roma",
-        "pick_probabilidad": 82.6,
-        "liga": "serie_a"
+        "fecha": "2026-12-20 13:30:00",
+        "local": "Feyenoord",
+        "visitante": "Twente",
+        "escudo_local": "https://crests.football-data.org/675.png",
+        "escudo_visitante": "https://crests.football-data.org/666.png",
+        "pick_recomendado": "Under 12.5 corners",
+        "pick_probabilidad": 82.0,
+        "liga": "eredivisie"
       },
       {
-        "fecha": "2026-12-19 15:00:00",
-        "local": "Burnley",
-        "visitante": "Stoke",
-        "escudo_local": "https://crests.football-data.org/328.png",
-        "escudo_visitante": "https://crests.football-data.org/70.png",
-        "pick_recomendado": "Hándicap asiático +0.5: Burnley",
-        "pick_probabilidad": 82.4,
-        "liga": "championship"
+        "fecha": "2026-12-20 16:30:00",
+        "local": "Arsenal",
+        "visitante": "Man United",
+        "escudo_local": "https://crests.football-data.org/57.png",
+        "escudo_visitante": "https://crests.football-data.org/66.png",
+        "pick_recomendado": "Más corners: Arsenal",
+        "pick_probabilidad": 81.7,
+        "liga": "premier_league"
       },
       {
-        "fecha": "2026-12-19 20:00:00",
-        "local": "Barcelona",
-        "visitante": "Sociedad",
-        "escudo_local": "https://crests.football-data.org/81.png",
-        "escudo_visitante": "https://crests.football-data.org/92.png",
-        "pick_recomendado": "Over 1.5 goles + Over 5.5 corners",
-        "pick_probabilidad": 82.1,
-        "liga": "la_liga"
+        "fecha": "2026-12-20 13:30:00",
+        "local": "Cambuur",
+        "visitante": "Groningen",
+        "escudo_local": "https://crests.football-data.org/1909.png",
+        "escudo_visitante": "https://crests.football-data.org/677.png",
+        "pick_recomendado": "Over 1.5 goles + Under 12.5 corners",
+        "pick_probabilidad": 81.6,
+        "liga": "eredivisie"
       }
     ],
-    "probabilidad_combinada": 55.9,
-    "cuota_combinada": 1.69,
+    "probabilidad_combinada": 54.7,
+    "cuota_combinada": 1.73,
     "liga": "mixta"
   }
 ]
