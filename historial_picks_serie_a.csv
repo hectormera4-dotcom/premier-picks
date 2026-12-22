@@ -139,13 +139,13 @@ fecha_partido,local,visitante,pick_recomendado,es_combo,pick_probabilidad,pick_c
 2026-12-13 19:45:00,Napoli,Milan,Over 6.5 corners,False,81.4,1.13,2026-12-13,1.0-1.0,True
 2026-12-14 17:30:00,Atalanta,Genoa,Under 12.5 corners,False,82.0,1.12,2026-12-14,3.0-0.0,True
 2026-12-14 19:45:00,Juventus,Monza,Doble oportunidad 1X + Under 13.5 corners,True,80.6,1.14,2026-12-14,1.0-2.0,False
-2026-12-18 17:30:00,Frosinone,Lazio,Over 1.5 goles + Over 5.5 corners,True,80.3,1.15,2026-12-18,,
+2026-12-18 17:30:00,Frosinone,Lazio,Over 1.5 goles + Over 5.5 corners,True,80.3,1.15,2026-12-18,2.0-6.0,True
 2026-12-18 19:45:00,Lecce,Inter,Over 1.5 goles,False,80.4,1.14,2026-12-18,1.0-5.0,True
-2026-12-19 14:00:00,Sassuolo,Parma,Under 12.5 corners,False,80.4,1.14,2026-12-19,,
-2026-12-19 17:00:00,Milan,Como,Over 5.5 corners,False,84.8,1.08,2026-12-19,,
+2026-12-19 14:00:00,Sassuolo,Parma,Under 12.5 corners,False,80.4,1.14,2026-12-19,4.0-1.0,False
+2026-12-19 17:00:00,Milan,Como,Over 5.5 corners,False,84.8,1.08,2026-12-19,1.0-1.0,True
 2026-12-19 19:45:00,Roma,Juventus,Hándicap asiático +0.5: Roma,False,82.6,1.11,2026-12-19,0.0-3.0,False
-2026-12-20 11:30:00,Fiorentina,Bologna,Under 11.5 corners,False,84.7,1.08,2026-12-20,,
-2026-12-20 14:00:00,Torino,Cagliari,Under 11.5 corners,False,84.1,1.09,2026-12-20,,
-2026-12-20 14:00:00,Venezia,Monza,Under 11.5 corners,False,82.6,1.11,2026-12-20,,
-2026-12-20 17:00:00,Genoa,Udinese,Over 6.5 corners,False,83.2,1.1,2026-12-20,,
-2026-12-20 19:45:00,Atalanta,Napoli,Under 11.5 corners,False,80.6,1.14,2026-12-20,,
+2026-12-20 11:30:00,Fiorentina,Bologna,Under 11.5 corners,False,84.7,1.08,2026-12-20,1.0-3.0,True
+2026-12-20 14:00:00,Torino,Cagliari,Under 11.5 corners,False,84.1,1.09,2026-12-20,1.0-0.0,False
+2026-12-20 14:00:00,Venezia,Monza,Under 11.5 corners,False,82.6,1.11,2026-12-20,1.0-2.0,True
+2026-12-20 17:00:00,Genoa,Udinese,Over 6.5 corners,False,83.2,1.1,2026-12-20,0.0-2.0,True
+2026-12-20 19:45:00,Atalanta,Napoli,Under 11.5 corners,False,80.6,1.14,2026-12-20,2.0-2.0,True

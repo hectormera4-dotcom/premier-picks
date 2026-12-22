@@ -226,15 +226,15 @@ fecha_partido,local,visitante,pick_recomendado,es_combo,pick_probabilidad,pick_c
 2026-12-12 15:00:00,Wolves,Millwall,Over 8.5 corners,False,81.9,1.12,2026-12-12,1.0-1.0,True
 2026-12-12 15:00:00,Cardiff,Southampton,Over 7.5 corners,False,81.5,1.13,2026-12-12,4.0-1.0,True
 2026-12-13 14:00:00,Lincoln,Norwich,Over 1.5 goles,False,80.1,1.15,2026-12-13,2.0-2.0,True
-2026-12-18 20:00:00,West Brom,Sheffield United,Over 7.5 corners,False,84.8,1.08,2026-12-18,,
-2026-12-19 12:30:00,Bristol City,Cardiff,Over 7.5 corners,False,82.0,1.12,2026-12-19,,
+2026-12-18 20:00:00,West Brom,Sheffield United,Over 7.5 corners,False,84.8,1.08,2026-12-18,2.0-0.0,True
+2026-12-19 12:30:00,Bristol City,Cardiff,Over 7.5 corners,False,82.0,1.12,2026-12-19,1.0-4.0,True
 2026-12-19 12:30:00,Millwall,Charlton,Hándicap asiático +0.5: Millwall,False,83.1,1.1,2026-12-19,1.0-1.0,True
-2026-12-19 12:30:00,Birmingham,West Ham,Over 1.5 goles + Over 5.5 corners,True,80.1,1.15,2026-12-19,,
-2026-12-19 12:30:00,Swansea,Preston,Over 6.5 corners,False,81.4,1.13,2026-12-19,,
+2026-12-19 12:30:00,Birmingham,West Ham,Over 1.5 goles + Over 5.5 corners,True,80.1,1.15,2026-12-19,0.0-2.0,True
+2026-12-19 12:30:00,Swansea,Preston,Over 6.5 corners,False,81.4,1.13,2026-12-19,1.0-1.0,True
 2026-12-19 12:30:00,Watford,Bolton,Hándicap asiático +1.5: Watford,False,81.5,1.13,2026-12-19,3.0-2.0,True
 2026-12-19 15:00:00,Middlesbrough,Portsmouth,Doble oportunidad 1X,False,80.8,1.14,2026-12-19,1.0-0.0,True
-2026-12-19 15:00:00,Norwich,Wolves,Over 6.5 corners,False,82.7,1.11,2026-12-19,,
+2026-12-19 15:00:00,Norwich,Wolves,Over 6.5 corners,False,82.7,1.11,2026-12-19,3.0-1.0,True
 2026-12-19 15:00:00,Burnley,Stoke,Hándicap asiático +0.5: Burnley,False,82.4,1.11,2026-12-19,3.0-3.0,True
-2026-12-19 15:00:00,Derby,Lincoln,Más tiros totales: Derby,False,84.5,1.08,2026-12-19,,
-2026-12-19 15:00:00,Wrexham,QPR,Over 6.5 corners,False,83.1,1.1,2026-12-19,,
-2026-12-19 15:00:00,Southampton,Blackburn,Under 13.5 corners,False,80.9,1.14,2026-12-19,,
+2026-12-19 15:00:00,Derby,Lincoln,Más tiros totales: Derby,False,84.5,1.08,2026-12-19,1.0-1.0,True
+2026-12-19 15:00:00,Wrexham,QPR,Over 6.5 corners,False,83.1,1.1,2026-12-19,2.0-1.0,True
+2026-12-19 15:00:00,Southampton,Blackburn,Under 13.5 corners,False,80.9,1.14,2026-12-19,3.0-2.0,True

@@ -148,11 +148,11 @@ fecha_partido,local,visitante,pick_recomendado,es_combo,pick_probabilidad,pick_c
 2026-12-14 20:00:00,Espanyol,Celta,Under 2.5 goles,False,80.6,1.14,2026-12-14,1-1,True
 2026-12-19 13:00:00,Sevilla,Santander,Hándicap asiático +0.5: Sevilla,False,80.4,1.14,2026-12-19,4-0,True
 2026-12-19 15:15:00,Valencia,Espanyol,Hándicap asiático +1.5: Valencia,False,80.1,1.15,2026-12-19,0-2,False
-2026-12-19 17:30:00,Osasuna,Villarreal,Under 11.5 corners,False,83.4,1.1,2026-12-19,,
-2026-12-19 20:00:00,Barcelona,Sociedad,Over 1.5 goles + Over 5.5 corners,True,82.1,1.12,2026-12-19,,
-2026-12-20 13:00:00,Vallecano,Malaga,Doble oportunidad 1X + Over 5.5 corners,True,82.5,1.11,2026-12-20,,
-2026-12-20 15:15:00,Celta,Ath Madrid,Under 10.5 corners,False,80.7,1.14,2026-12-20,,
-2026-12-20 17:30:00,Getafe,Levante,Under 11.5 corners,False,84.8,1.08,2026-12-20,,
-2026-12-20 17:30:00,Alaves,Elche,Over 6.5 corners,False,83.0,1.11,2026-12-20,,
-2026-12-20 20:00:00,La Coruna,Real Madrid,Doble oportunidad X2 + Over 5.5 corners,True,82.5,1.11,2026-12-20,,
-2026-12-21 20:00:00,Ath Bilbao,Betis,Under 13.5 corners,False,82.0,1.12,2026-12-21,,
+2026-12-19 17:30:00,Osasuna,Villarreal,Under 11.5 corners,False,83.4,1.1,2026-12-19,1-3,True
+2026-12-19 20:00:00,Barcelona,Sociedad,Over 1.5 goles + Over 5.5 corners,True,82.1,1.12,2026-12-19,3-0,True
+2026-12-20 13:00:00,Vallecano,Malaga,Doble oportunidad 1X + Over 5.5 corners,True,82.5,1.11,2026-12-20,3-2,True
+2026-12-20 15:15:00,Celta,Ath Madrid,Under 10.5 corners,False,80.7,1.14,2026-12-20,0-2,False
+2026-12-20 17:30:00,Getafe,Levante,Under 11.5 corners,False,84.8,1.08,2026-12-20,1-0,True
+2026-12-20 17:30:00,Alaves,Elche,Over 6.5 corners,False,83.0,1.11,2026-12-20,2-0,True
+2026-12-20 20:00:00,La Coruna,Real Madrid,Doble oportunidad X2 + Over 5.5 corners,True,82.5,1.11,2026-12-20,0-3,True
+2026-12-21 20:00:00,Ath Bilbao,Betis,Under 13.5 corners,False,82.0,1.12,2026-12-21,2-1,True
