@@ -4,28 +4,165 @@
     "es_gratis": true,
     "partidos": [
       {
-        "fecha": "2026-12-22 18:45:00",
-        "local": "Sp Braga",
-        "visitante": "Academico Viseu",
-        "escudo_local": "https://crests.football-data.org/5613.png",
-        "escudo_visitante": "https://crests.football-data.org/5527.png",
+        "fecha": "2026-12-26 12:30:00",
+        "local": "Aston Villa",
+        "visitante": "Leeds",
+        "escudo_local": "https://crests.football-data.org/58.png",
+        "escudo_visitante": "https://crests.football-data.org/341.png",
         "pick_recomendado": "Under 12.5 corners",
-        "pick_probabilidad": 87.2,
-        "liga": "primeira_liga"
+        "pick_probabilidad": 82.9,
+        "liga": "premier_league"
       },
       {
-        "fecha": "2026-12-22 20:45:00",
-        "local": "Sp Lisbon",
-        "visitante": "Estoril",
-        "escudo_local": "https://crests.football-data.org/498.png",
-        "escudo_visitante": "https://crests.football-data.org/582.png",
-        "pick_recomendado": "Doble oportunidad 1X + Más corners: Sp Lisbon",
-        "pick_probabilidad": 80.3,
-        "liga": "primeira_liga"
+        "fecha": "2026-12-26 12:30:00",
+        "local": "Bolton",
+        "visitante": "Burnley",
+        "escudo_local": "https://crests.football-data.org/60.png",
+        "escudo_visitante": "https://crests.football-data.org/328.png",
+        "pick_recomendado": "Over 1.5 goles",
+        "pick_probabilidad": 82.5,
+        "liga": "championship"
+      },
+      {
+        "fecha": "2026-12-26 15:00:00",
+        "local": "Cardiff",
+        "visitante": "Millwall",
+        "escudo_local": "https://crests.football-data.org/715.png",
+        "escudo_visitante": "https://crests.football-data.org/384.png",
+        "pick_recomendado": "Over 7.5 corners",
+        "pick_probabilidad": 82.0,
+        "liga": "championship"
       }
     ],
-    "probabilidad_combinada": 70.0,
-    "cuota_combinada": 1.33,
-    "liga": "primeira_liga"
+    "probabilidad_combinada": 56.1,
+    "cuota_combinada": 1.68,
+    "liga": "mixta"
+  },
+  {
+    "nombre": "Combinada #2",
+    "es_gratis": false,
+    "partidos": [
+      {
+        "fecha": "2026-12-26 15:00:00",
+        "local": "Stoke",
+        "visitante": "Wrexham",
+        "escudo_local": "https://crests.football-data.org/70.png",
+        "escudo_visitante": "https://crests.football-data.org/404.png",
+        "pick_recomendado": "Over 6.5 corners",
+        "pick_probabilidad": 86.5,
+        "liga": "championship"
+      },
+      {
+        "fecha": "2026-12-26 15:00:00",
+        "local": "Blackburn",
+        "visitante": "Birmingham",
+        "escudo_local": "https://crests.football-data.org/59.png",
+        "escudo_visitante": "https://crests.football-data.org/332.png",
+        "pick_recomendado": "Under 13.5 corners",
+        "pick_probabilidad": 84.7,
+        "liga": "championship"
+      },
+      {
+        "fecha": "2026-12-26 15:00:00",
+        "local": "Preston",
+        "visitante": "Derby",
+        "escudo_local": "https://crests.football-data.org/1081.png",
+        "escudo_visitante": "https://crests.football-data.org/342.png",
+        "pick_recomendado": "Hándicap asiático +1.5: Preston",
+        "pick_probabilidad": 83.9,
+        "liga": "championship"
+      },
+      {
+        "fecha": "2026-12-26 15:00:00",
+        "local": "Lincoln",
+        "visitante": "West Brom",
+        "escudo_local": "https://crests.football-data.org/1126.png",
+        "escudo_visitante": "https://crests.football-data.org/74.png",
+        "pick_recomendado": "Over 6.5 corners",
+        "pick_probabilidad": 83.0,
+        "liga": "championship"
+      }
+    ],
+    "probabilidad_combinada": 51.0,
+    "cuota_combinada": 1.86,
+    "liga": "championship"
+  },
+  {
+    "nombre": "Combinada #3",
+    "es_gratis": false,
+    "partidos": [
+      {
+        "fecha": "2026-12-26 15:00:00",
+        "local": "Portsmouth",
+        "visitante": "Watford",
+        "escudo_local": "https://crests.football-data.org/325.png",
+        "escudo_visitante": "https://crests.football-data.org/346.png",
+        "pick_recomendado": "Over 7.5 corners",
+        "pick_probabilidad": 81.7,
+        "liga": "championship"
+      },
+      {
+        "fecha": "2026-12-26 17:30:00",
+        "local": "Hull",
+        "visitante": "Liverpool",
+        "escudo_local": "https://crests.football-data.org/322.png",
+        "escudo_visitante": "https://crests.football-data.org/64.png",
+        "pick_recomendado": "Under 13.5 corners",
+        "pick_probabilidad": 81.5,
+        "liga": "premier_league"
+      },
+      {
+        "fecha": "2026-12-26 15:00:00",
+        "local": "West Ham",
+        "visitante": "Norwich",
+        "escudo_local": "https://crests.football-data.org/563.png",
+        "escudo_visitante": "https://crests.football-data.org/68.png",
+        "pick_recomendado": "Over 1.5 goles + Over 5.5 corners",
+        "pick_probabilidad": 81.3,
+        "liga": "championship"
+      }
+    ],
+    "probabilidad_combinada": 54.1,
+    "cuota_combinada": 1.75,
+    "liga": "mixta"
+  },
+  {
+    "nombre": "Combinada #4",
+    "es_gratis": false,
+    "partidos": [
+      {
+        "fecha": "2026-12-26 12:30:00",
+        "local": "Sheffield United",
+        "visitante": "Middlesbrough",
+        "escudo_local": "https://crests.football-data.org/356.png",
+        "escudo_visitante": "https://crests.football-data.org/343.png",
+        "pick_recomendado": "Over 7.5 corners",
+        "pick_probabilidad": 81.2,
+        "liga": "championship"
+      },
+      {
+        "fecha": "2026-12-26 15:00:00",
+        "local": "Wolves",
+        "visitante": "Swansea",
+        "escudo_local": "https://crests.football-data.org/76.png",
+        "escudo_visitante": "https://crests.football-data.org/72.png",
+        "pick_recomendado": "Under 13.5 corners",
+        "pick_probabilidad": 81.1,
+        "liga": "championship"
+      },
+      {
+        "fecha": "2026-12-26 15:00:00",
+        "local": "Fulham",
+        "visitante": "Brighton",
+        "escudo_local": "https://crests.football-data.org/63.png",
+        "escudo_visitante": "https://crests.football-data.org/397.png",
+        "pick_recomendado": "Hándicap asiático +1.5: Fulham",
+        "pick_probabilidad": 81.1,
+        "liga": "premier_league"
+      }
+    ],
+    "probabilidad_combinada": 53.4,
+    "cuota_combinada": 1.77,
+    "liga": "mixta"
   }
 ]
