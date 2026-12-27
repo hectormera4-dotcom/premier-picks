@@ -238,7 +238,7 @@ fecha_partido,local,visitante,pick_recomendado,es_combo,pick_probabilidad,pick_c
 2026-12-19 15:00:00,Derby,Lincoln,Más tiros totales: Derby,False,84.5,1.08,2026-12-19,1.0-1.0,True
 2026-12-19 15:00:00,Wrexham,QPR,Over 6.5 corners,False,83.1,1.1,2026-12-19,2.0-1.0,True
 2026-12-19 15:00:00,Southampton,Blackburn,Under 13.5 corners,False,80.9,1.14,2026-12-19,3.0-2.0,True
-2026-12-26 12:30:00,Bolton,Burnley,Over 1.5 goles,False,82.5,1.11,2026-12-26,,
+2026-12-26 12:30:00,Bolton,Burnley,Over 1.5 goles,False,82.5,1.11,2026-12-26,2.0-1.0,True
 2026-12-26 12:30:00,Sheffield United,Middlesbrough,Over 7.5 corners,False,81.2,1.13,2026-12-26,,
 2026-12-26 15:00:00,Portsmouth,Watford,Over 7.5 corners,False,81.7,1.12,2026-12-26,,
 2026-12-26 15:00:00,Blackburn,Birmingham,Under 13.5 corners,False,84.7,1.08,2026-12-26,,
@@ -248,5 +248,5 @@ fecha_partido,local,visitante,pick_recomendado,es_combo,pick_probabilidad,pick_c
 2026-12-26 15:00:00,Stoke,Wrexham,Over 6.5 corners,False,86.5,1.06,2026-12-26,,
 2026-12-26 15:00:00,Cardiff,Millwall,Over 7.5 corners,False,82.0,1.12,2026-12-26,,
 2026-12-26 15:00:00,Lincoln,West Brom,Over 6.5 corners,False,83.0,1.11,2026-12-26,,
-2026-12-26 15:00:00,Preston,Derby,Hándicap asiático +1.5: Preston,False,83.9,1.09,2026-12-26,,
+2026-12-26 15:00:00,Preston,Derby,Hándicap asiático +1.5: Preston,False,83.9,1.09,2026-12-26,1.0-1.0,True
 2026-12-26 15:00:00,Charlton,Southampton,Under 13.5 corners,False,80.6,1.14,2026-12-26,,
