@@ -102,6 +102,8 @@ fecha_partido,local,visitante,pick_recomendado,es_combo,pick_probabilidad,pick_c
 2026-12-22 18:45:00,Sp Braga,Academico Viseu,Under 12.5 corners,False,87.2,1.05,2026-12-22,3.0-2.0,False
 2026-12-22 20:45:00,Sp Lisbon,Estoril,Doble oportunidad 1X + Más corners: Sp Lisbon,True,80.3,1.15,2026-12-22,3.0-1.0,True
 2026-12-27 15:30:00,Santa Clara,Estrela,Hándicap asiático +0.5: Santa Clara,False,80.1,1.15,2026-12-27,4.0-0.0,True
-2026-12-28 18:00:00,Maritimo,Sp Braga,Doble oportunidad X2,False,80.1,1.15,2026-12-28,,
-2026-12-28 18:45:00,Gil Vicente,Arouca,Over 5.5 corners,False,84.7,1.08,2026-12-28,,
-2026-12-28 20:45:00,Porto,Nacional,Under 13.5 corners,False,80.1,1.15,2026-12-28,,
+2026-12-28 18:00:00,Maritimo,Sp Braga,Doble oportunidad X2,False,80.1,1.15,2026-12-28,0.0-2.0,True
+2026-12-28 18:45:00,Gil Vicente,Arouca,Over 5.5 corners,False,84.7,1.08,2026-12-28,1.0-1.0,True
+2026-12-28 20:45:00,Porto,Nacional,Under 13.5 corners,False,80.1,1.15,2026-12-28,3.0-1.0,True
+2026-12-29 18:45:00,Casa Pia,Famalicao,Under 12.5 corners,False,80.8,1.14,2026-12-29,,
+2026-12-29 20:45:00,Benfica,Sp Lisbon,Under 11.5 corners,False,82.7,1.11,2026-12-29,,
