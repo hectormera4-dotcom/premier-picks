@@ -251,7 +251,7 @@ fecha_partido,local,visitante,pick_recomendado,es_combo,pick_probabilidad,pick_c
 2026-12-26 15:00:00,Preston,Derby,Hándicap asiático +1.5: Preston,False,83.9,1.09,2026-12-26,1.0-1.0,True
 2026-12-26 15:00:00,Charlton,Southampton,Under 13.5 corners,False,80.6,1.14,2026-12-26,2.0-1.0,True
 2026-12-29 18:00:00,Wrexham,Blackburn,Under 11.5 corners,False,80.4,1.14,2026-12-29,,
-2026-12-29 19:45:00,West Brom,Preston,Hándicap asiático +0.5: West Brom,False,80.6,1.14,2026-12-29,,
+2026-12-29 19:45:00,West Brom,Preston,Hándicap asiático +0.5: West Brom,False,80.6,1.14,2026-12-29,0.0-6.0,False
 2026-12-29 19:45:00,Derby,Sheffield United,Under 13.5 corners,False,80.8,1.14,2026-12-29,,
 2026-12-29 19:45:00,Swansea,QPR,Under 12.5 corners,False,81.0,1.13,2026-12-29,,
 2026-12-29 19:45:00,Watford,Wolves,Over 7.5 corners,False,81.5,1.13,2026-12-29,,
