@@ -169,13 +169,14 @@ fecha_partido,local,visitante,pick_recomendado,es_combo,pick_probabilidad,pick_c
 2026-12-27 14:00:00,Coventry,Chelsea,Over 1.5 goles + Under 13.5 corners,True,80.2,1.15,2026-12-27,1.0-3.0,True
 2026-12-27 16:30:00,Man United,Nott'm Forest,Over 7.5 corners,False,80.7,1.14,2026-12-27,2.0-0.0,True
 2026-12-27 19:00:00,Crystal Palace,Arsenal,Over 6.5 corners,False,80.5,1.14,2026-12-27,1.0-1.0,True
-2026-12-29 19:30:00,Hull,Leeds,Over 6.5 corners,False,81.2,1.13,2026-12-29,,
+2026-12-29 19:30:00,Hull,Leeds,Over 6.5 corners,False,81.2,1.13,2026-12-29,0.0-5.0,True
 2026-12-29 19:30:00,Tottenham,Brighton,Hándicap asiático +1.5: Tottenham,False,80.5,1.14,2026-12-29,1.0-1.0,True
-2026-12-29 20:15:00,Everton,Man City,Over 7.5 corners,False,80.8,1.14,2026-12-29,,
-2026-12-30 19:30:00,Fulham,Arsenal,Under 12.5 corners,False,81.2,1.13,2026-12-30,,
-2026-12-30 19:30:00,Coventry,Brentford,Under 11.5 corners,False,80.3,1.14,2026-12-30,,
-2026-12-30 19:30:00,Newcastle,Nott'm Forest,Under 13.5 corners,False,81.1,1.13,2026-12-30,,
-2026-12-30 19:30:00,Man United,Sunderland,Más corners: Man United,False,83.4,1.1,2026-12-30,,
+2026-12-29 20:15:00,Everton,Man City,Over 7.5 corners,False,80.8,1.14,2026-12-29,0.0-0.0,True
+2026-12-30 19:30:00,Fulham,Arsenal,Under 12.5 corners,False,81.2,1.13,2026-12-30,1.0-2.0,True
+2026-12-30 19:30:00,Coventry,Brentford,Under 11.5 corners,False,80.3,1.14,2026-12-30,1.0-3.0,True
+2026-12-30 19:30:00,Newcastle,Nott'm Forest,Under 13.5 corners,False,81.1,1.13,2026-12-30,2.0-2.0,False
+2026-12-30 19:30:00,Man United,Sunderland,Más corners: Man United,False,83.4,1.1,2026-12-30,2.0-0.0,False
 2026-12-30 19:30:00,Crystal Palace,Bournemouth,Over 1.5 goles,False,80.0,1.15,2026-12-30,0.0-2.0,True
 2026-12-30 20:15:00,Aston Villa,Liverpool,Over 1.5 goles,False,80.8,1.14,2026-12-30,2.0-5.0,True
 2026-12-30 20:15:00,Ipswich,Chelsea,Over 1.5 goles,False,80.1,1.15,2026-12-30,0.0-4.0,True
+2027-01-01 20:00:00,Leeds,Everton,Hándicap asiático +0.5: Leeds,False,80.5,1.14,2027-01-01,,
