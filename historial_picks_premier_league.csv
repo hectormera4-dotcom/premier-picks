@@ -180,3 +180,10 @@ fecha_partido,local,visitante,pick_recomendado,es_combo,pick_probabilidad,pick_c
 2026-12-30 20:15:00,Aston Villa,Liverpool,Over 1.5 goles,False,80.8,1.14,2026-12-30,2.0-5.0,True
 2026-12-30 20:15:00,Ipswich,Chelsea,Over 1.5 goles,False,80.1,1.15,2026-12-30,0.0-4.0,True
 2027-01-01 20:00:00,Leeds,Everton,Hándicap asiático +0.5: Leeds,False,80.5,1.14,2027-01-01,,
+2027-01-02 12:30:00,Brighton,Man United,Under 13.5 corners,False,85.2,1.07,2027-01-02,,
+2027-01-02 15:00:00,Brentford,Crystal Palace,Under 12.5 corners,False,83.0,1.11,2027-01-02,,
+2027-01-02 15:00:00,Arsenal,Ipswich,Over 7.5 corners,False,80.2,1.15,2027-01-02,,
+2027-01-02 15:00:00,Sunderland,Hull,Over 6.5 corners,False,80.2,1.15,2027-01-02,,
+2027-01-02 15:00:00,Liverpool,Coventry,Over 1.5 goles,False,80.6,1.14,2027-01-02,,
+2027-01-02 15:00:00,Nott'm Forest,Fulham,Over 6.5 corners,False,83.3,1.1,2027-01-02,,
+2027-01-02 17:30:00,Bournemouth,Aston Villa,Under 13.5 corners,False,80.7,1.14,2027-01-02,,
